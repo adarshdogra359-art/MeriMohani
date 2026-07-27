@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<button id="musicBtn">🎵 Birthday Music</button>
+
+<audio id="bgMusic" loop>
+    <source src="birthday1.mp3" type="audio/mpeg">
+</audio>
+    <div class="cursor"></div>
+    <div class="container">
+        <h1>Happy Birthday Mohani Ji💗</h1>
+        <div class="greeting"></div>
+        <button class="cta-button">Chalo Ab Yaha Click Kro🤭 💕</button>
+    </div>
+
+    <script src="script.js">
+        
+    </script>
+<script>
+const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+bgMusic.volume = 0.4;
+
+musicBtn.onclick = () => {
+    if (bgMusic.paused) {
+        bgMusic.play();
+        musicBtn.innerHTML = "⏸ Pause Music";
+    } else {
+        bgMusic.pause();
+        musicBtn.innerHTML = "🎵 Birthday Music";
+    }
+};
+</script>
+</body>
+</html>

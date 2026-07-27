@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Cake 🎂</title>
+
+<link rel="stylesheet" href="cake.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+<button id="musicBtn">🎵 Birthday Music</button>
+
+<audio id="bgMusic" loop>
+    <source src="birthday1.mp3" type="audio/mpeg">
+</audio>
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<p>Tap the cake to cut it ❤️</p>
+
+<div id="cake">
+
+<div class="icing"></div>
+
+<div class="candles">
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+</div>
+
+<div id="cutLine"></div>
+
+<div class="text">
+Happy Birthday 💖
+</div>
+
+</div>
+
+<div id="message">
+🎉 Yay!! Thank you for cutting the cake! 💖<br>
+I have one more surprise waiting for you... ✨
+</div>
+
+<button id="nextBtn">
+Continue ➜
+</button>
+
+</div>
+
+<script src="cake.js"></script>
+<script>
+const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+bgMusic.volume = 0.4;
+
+musicBtn.onclick = () => {
+    if (bgMusic.paused) {
+        bgMusic.play();
+        musicBtn.innerHTML = "⏸ Pause Music";
+    } else {
+        bgMusic.pause();
+        musicBtn.innerHTML = "🎵 Birthday Music";
+    }
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e8,#fff0f5,#ffe7d6);
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+padding:20px;
+}
+
+h1{
+font-family: 'Dancing Script', cursive;
+font-size: 4rem;
+color: #ff4f9a;
+text-shadow: 0 0 15px rgba(255,105,180,.5);
+margin-bottom:20px;
+}
+
+p{
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+#yesBtn{
+background:#ff4081;
+color:white;
+}
+
+#yesBtn:hover{
+transform:scale(1.1);
+}
+
+#noBtn{
+background:#666;
+color:white;
+position:relative;
+}
+
+#finalText{
+display:none;
+margin-top:50px;
+font-size:2rem;
+color:#ff4081;
+animation:fade 1.5s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+#musicBtn{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(45deg, #ff69b4, #ff4081);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 6px 15px rgba(255,105,180,.4);
+    transition: all 0.3s ease;
+    font-family: 'Quicksand', sans-serif;
+}
+
+#musicBtn:hover{
+    transform: scale(1.05);
+}
